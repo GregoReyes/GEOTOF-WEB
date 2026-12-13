@@ -209,3 +209,7 @@ a.contacto:hover { background: rgba(255, 255, 255, 0.12); }
 .sin-js .menu a { border: 0; padding: 6px 0; }
 .contacto .ico--azul { background: var(--azul); }
 .contacto .v { overflow-wrap: normal; word-break: normal; }
+.drones .logo-dji { display: block; width: 120px; height: auto; margin-bottom: 14px; }
+.drones .galeria--una { grid-template-columns: 1fr; }
+.drones .galeria--una figure { background: #FFFFFF; border: 1px solid #E3E8F0; border-radius: 14px; padding: 28px 20px 16px; }
+.drones .galeria--una img { width: 100%; height: auto; max-width: 520px; display: block; margin: 0 auto; }
