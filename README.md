@@ -25,7 +25,7 @@ Sitio estático (HTML + CSS, un JavaScript mínimo para el menú en celular). No
 5. Revisa en el celular: menú, botones de WhatsApp, enlace del recorrido 360 y página 404 (abre una dirección inventada, por ejemplo `.../geotof-web/prueba`).
 
 ### Imagen al compartir (Open Graph)
-En `index.html`, las etiquetas `og:url` y `og:image` usan `https://gregoreyes.github.io/GEOTOF-WEB/`. Si la dirección final es otra (u obtienes dominio propio), cámbiala en esas dos líneas. Para comprobar la vista previa, pega la URL en un chat de WhatsApp o en el depurador de Facebook.
+En `index.html`, las etiquetas `og:url` y `og:image` usan `https://geotof.com/`. Si la dirección final es otra (u obtienes dominio propio), cámbiala en esas dos líneas. Para comprobar la vista previa, pega la URL en un chat de WhatsApp o en el depurador de Facebook.
 
 ### Dominio propio (más adelante)
 Aún no hay dominio, por eso no hay archivo `CNAME`. Cuando lo haya: Settings → Pages → Custom domain, configura el DNS según la guía de GitHub y actualiza `og:url` y `og:image`.
@@ -45,3 +45,7 @@ La firma temporal vale hasta el lanzamiento del H1. Cada lugar donde aparece lle
 
 ## Qué NO debe ir en este repositorio
 Es público: nada de cotizaciones, prospectos, finanzas, datos fiscales ni documentos de clientes.
+
+## Dominio propio
+
+El sitio usa **geotof.com** (archivo `CNAME`). DNS en Namecheap (Advanced DNS): 4 registros A `@` → 185.199.108.153 / .109.153 / .110.153 / .111.153 y CNAME `www` → gregoreyes.github.io. En Settings → Pages: Custom domain `geotof.com` y «Enforce HTTPS» activado.
