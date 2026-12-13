@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoTOF · Topografía con dron y fotogrametría, LiDAR y recorridos 360 en todo México</title>
+<meta name="description" content="GeoTOF, ingeniería de precisión: topografía con dron y fotogrametría, levantamientos LiDAR, recorridos 360 aéreos y de interiores, termografía, batimetría y venta de drones DJI Enterprise. Servicio en todo México.">
+<meta name="theme-color" content="#1B2B4D">
+<!-- Open Graph: al conocer la dirección definitiva del sitio, cambia la URL base en og:url y og:image (ver README.md) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="GeoTOF">
+<meta property="og:title" content="GeoTOF · Ingeniería de precisión">
+<meta property="og:description" content="Topografía con dron y fotogrametría · LiDAR · Recorridos 360. Servicio en todo México. Escríbenos por WhatsApp.">
+<meta property="og:url" content="https://gregoreyes.github.io/geotof-web/">
+<meta property="og:image" content="https://gregoreyes.github.io/geotof-web/assets/img/og-geotof.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoTOF, ingeniería de precisión: topografía con dron y fotogrametría, LiDAR y recorridos 360">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fuentes/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="sin-js">
+
+<!-- Iconos (dibujo propio) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.6 3 15.6c0 2.5.8 4.9 2.1 6.9L3.6 28.4l6.1-1.6c1.9 1 4 1.6 6.3 1.6 7.2 0 13-5.6 13-12.7S23.2 3 16 3zm0 23c-2 0-3.9-.5-5.5-1.5l-.4-.2-3.6.9.9-3.4-.3-.4a10 10 0 0 1-1.7-5.7C5.4 10 10.2 5.4 16 5.4s10.6 4.6 10.6 10.2S21.8 26 16 26z"/><path fill="currentColor" d="M21.9 18.5c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.5 8.5 0 0 1-4.2-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5.5"/></symbol>
+  <symbol id="i-mx" viewBox="0 0 20 26"><path d="M10 0C4.5 0 0 4.4 0 9.8 0 17 10 26 10 26s10-9 10-16.2C20 4.4 15.5 0 10 0z" fill="#D62828"/><circle cx="10" cy="9.6" r="3.8" fill="#FFFFFF"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-externo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <!-- Iconos de servicios -->
+  <symbol id="s-termo" viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="16" rx="3" fill="#3474D4"/><circle cx="17" cy="13" r="5" fill="#D62828"/><circle cx="17" cy="13" r="2.2" fill="#FFD27A"/><rect x="7" y="9" width="4" height="10" rx="2" fill="#9DBDF2"/></symbol>
+  <symbol id="s-bati" viewBox="0 0 28 28"><path d="M2 9c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2" fill="none" stroke="#9DBDF2" stroke-width="2"/><path d="M3 13c5 2 6 8 11 8s7-6 11-8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 2.5"/><path d="M14 9v8" stroke="#D62828" stroke-width="2"/><circle cx="14" cy="18.5" r="1.8" fill="#D62828"/></symbol>
+  <symbol id="s-vol" viewBox="0 0 28 28"><path d="M3 22L11 8l5 7 3-4 6 11z" fill="#3474D4" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 22h22" stroke="#D62828" stroke-width="2"/></symbol>
+  <symbol id="s-des" viewBox="0 0 28 28"><path d="M5 7l15-2 3 15-16 3z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="3 2"/><g fill="#D62828"><circle cx="5" cy="7" r="2.4"/><circle cx="20" cy="5" r="2.4"/><circle cx="23" cy="20" r="2.4"/><circle cx="7" cy="23" r="2.4"/></g></symbol>
+  <symbol id="s-lote" viewBox="0 0 28 28"><rect x="3" y="4" width="22" height="20" rx="2" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><path d="M3 14h22M10 4v20M18 4v20" stroke="#9DBDF2" stroke-width="1.6"/><rect x="10.8" y="14.8" width="6.4" height="8.4" fill="#D62828"/></symbol>
+  <symbol id="s-video" viewBox="0 0 28 28"><rect x="3" y="7" width="16" height="14" rx="3" fill="#3474D4"/><path d="M19 12l6-3v10l-6-3z" fill="#9DBDF2"/><path d="M9 11v6l5-3z" fill="#FFFFFF"/></symbol>
+  <symbol id="s-geo" viewBox="0 0 28 28"><path d="M4 9l10-5 10 5-10 5z" fill="#3474D4"/><path d="M4 14l10 5 10-5" fill="none" stroke="#9DBDF2" stroke-width="1.8"/><path d="M4 19l10 5 10-5" fill="none" stroke="#FFFFFF" stroke-width="1.8"/></symbol>
+</svg>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <!-- FIRMA TEMPORAL. Al lanzar el H1 cambia este archivo (ver README.md) -->
+    <a class="logo" href="#inicio" aria-label="GeoTOF, ir al inicio"><img src="assets/marca/geotof-firma-blanca.svg" alt="GeoTOF" width="111" height="30"></a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><svg aria-hidden="true"><use href="#i-menu"/></svg>Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#recorridos-360">Recorridos 360</a></li>
+        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="#drones">Venta de drones</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a class="boton boton--rojo menu-cta" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- 1. INICIO -->
+<section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+  <div class="contenedor">
+    <div>
+      <h1 id="titulo-inicio">
+        <!-- FIRMA TEMPORAL. Al lanzar el H1 cambia este archivo (ver README.md) -->
+        <img class="firma" src="assets/marca/geotof-firma-blanca.svg" alt="GeoTOF" width="380" height="103">
+        <span class="sr-only"> · </span><span class="lema">Ingeniería de precisión</span>
+      </h1>
+      <p class="servicios-hero"><span style="display:block">Topografía con dron y fotogrametría</span><span class="sr-only"> · </span>LiDAR<span class="sep" aria-hidden="true">·</span>Recorridos 360</p>
+      <p class="cobertura"><svg aria-hidden="true"><use href="#i-mx"/></svg>Servicio en todo México</p>
+      <div class="botones">
+        <a class="boton boton--rojo" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Escríbenos por WhatsApp</a>
+        <a class="boton boton--borde" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <figure class="visual">
+      <img src="assets/img/mapa-vuelo.svg" alt="Ilustración de un levantamiento con dron: ruta de vuelo en líneas paralelas sobre un terreno con curvas de nivel y un lote delimitado" width="640" height="520">
+      <figcaption>Ilustración: el dron recorre una ruta planeada y de sus fotos salen mapas, curvas de nivel y medidas.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Qué es la fotogrametría -->
+<section class="seccion" aria-labelledby="titulo-foto">
+  <div class="contenedor explica">
+    <div>
+      <span class="antetitulo">Topografía con dron</span>
+      <h2 id="titulo-foto">¿Qué es la fotogrametría?</h2>
+      <hr class="raya">
+      <p class="cita">El dron toma cientos de fotos aéreas traslapadas y un software las convierte en mapas y modelos 3D de los que se sacan medidas.</p>
+    </div>
+    <div>
+      <p>Con el posicionamiento del dron y puntos de control medidos en tierra, el resultado queda georreferenciado y se comprueba con puntos de verificación. De un mismo vuelo salen el ortomosaico, la nube de puntos, los modelos del terreno, las curvas de nivel y los planos.</p>
+      <p>Donde hay vegetación densa las fotos no ven el suelo: ahí recomendamos un <strong>levantamiento LiDAR</strong> o medición en campo. Te ayudamos a elegir el método según tu terreno.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SERVICIOS -->
+<section class="seccion seccion--gris" id="servicios" aria-labelledby="titulo-servicios">
+  <div class="contenedor">
+    <span class="antetitulo">Servicios</span>
+    <h2 id="titulo-servicios">Lo que hacemos por tu proyecto</h2>
+    <hr class="raya">
+    <p class="intro">Trabajamos con drones y sensores profesionales, y te entregamos el resultado listo para usar: mapas, modelos 3D, planos y recorridos.</p>
+
+    <div class="destacados">
+      <!-- Topografía con dron y fotogrametría -->
+      <article class="destacado" id="topografia">
+        <div class="imagen" style="background:#EEF3FB"><img src="assets/img/productos-fotogrametria.svg" alt="Ilustración de capas obtenidas de un mismo vuelo: ortomosaico, modelo digital del terreno y curvas de nivel" width="640" height="480" loading="lazy"></div>
+        <div class="cuerpo">
+          <span class="etiqueta">Levantamiento fotogramétrico</span>
+          <h3>Topografía con dron y fotogrametría</h3>
+          <p>Levantamos tu terreno con fotografías aéreas de dron para obtener un mapa fotográfico a escala, el relieve y los planos del predio o de la obra.</p>
+          <h4>Qué te entregamos</h4>
+          <ul class="entregas">
+            <li>Ortomosaico georreferenciado</li>
+            <li>Nube de puntos</li>
+            <li>Modelos digitales de superficie y del terreno</li>
+            <li>Curvas de nivel</li>
+            <li>Modelo 3D con textura</li>
+            <li>Planos topográficos, perfiles y secciones</li>
+            <li>Reporte de precisión con puntos de verificación, cuando el proyecto lo incluye</li>
+          </ul>
+          <h4>Para quién</h4>
+          <ul class="chips">
+            <li>Constructoras</li><li>Inmobiliarias</li><li>Agricultores</li><li>Minería</li><li>Municipios</li><li>Ejidatarios</li><li>Propietarios</li>
+          </ul>
+          <a class="boton boton--rojo" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20cotizar%20un%20levantamiento%20fotogram%C3%A9trico%20%28topograf%C3%ADa%20con%20dron%29." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Cotizar levantamiento fotogramétrico</a>
+        </div>
+      </article>
+
+      <!-- LiDAR -->
+      <article class="destacado" id="lidar">
+        <div class="imagen" style="background:#0F1A30"><img src="assets/img/nube-lidar.svg" alt="Ilustración de una nube de puntos LiDAR con el suelo coloreado por altura, copas de árboles y una construcción" width="640" height="400" loading="lazy"></div>
+        <div class="cuerpo">
+          <span class="etiqueta">Levantamiento LiDAR</span>
+          <h3>Levantamiento LiDAR con dron</h3>
+          <p>Un láser montado en el dron lanza pulsos y mide cuánto tardan en regresar. Como parte de los pulsos pasa por los huecos del follaje y llega al suelo, se obtiene el relieve aunque haya árboles o matorral, además de modelos 3D de terreno y estructuras.</p>
+          <h4>Qué te entregamos</h4>
+          <ul class="entregas">
+            <li>Nube de puntos clasificada (suelo, vegetación, construcciones)</li>
+            <li>Modelos digitales del terreno y de superficie</li>
+            <li>Curvas de nivel</li>
+            <li>Perfiles y secciones</li>
+            <li>Modelos 3D de terreno, estructuras o vegetación</li>
+            <li>Reporte de precisión con puntos de verificación, cuando el proyecto lo incluye</li>
+          </ul>
+          <h4>Para quién</h4>
+          <ul class="chips">
+            <li>Constructoras</li><li>Minería</li><li>Agricultores</li><li>Municipios</li><li>Ejidatarios</li><li>Propietarios</li><li>Energía</li>
+          </ul>
+          <p class="nota">Ideal para predios con monte, cauces o líneas eléctricas. El fondo de ríos y presas se mide con batimetría.</p>
+          <a class="boton boton--rojo" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20cotizar%20un%20levantamiento%20LiDAR%20con%20dron." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Cotizar levantamiento LiDAR</a>
+        </div>
+      </article>
+
+      <!-- Recorridos 360 (resumen; detalle en su sección) -->
+      <article class="destacado">
+        <div class="imagen" style="background:#1B2B4D;padding:16px"><img src="assets/img/recorrido-360.svg" alt="Ilustración de un recorrido 360 aéreo con lotes marcados como disponibles o vendidos y puntos de interés" width="800" height="460" loading="lazy"></div>
+        <div class="cuerpo">
+          <span class="etiqueta">Bienes raíces</span>
+          <h3>Recorridos 360: aéreos con lotificación e interiores</h3>
+          <p>Una vista panorámica de 360 grados desde el aire, que se recorre con el dedo en el celular o se ve como video corto. Sobre ella señalamos accesos, playas o parques y, con tu plano de lotificación o un levantamiento, cada lote con su número y si está disponible. Para interiores, un recorrido para “caminar” de cuarto en cuarto.</p>
+          <h4>Qué te entregamos</h4>
+          <ul class="entregas">
+            <li>Recorrido 360 aéreo con puntos de interés</li>
+            <li>Recorrido 360 aéreo con lotificación: lote, manzana, superficie y estado</li>
+            <li>Recorrido virtual 360 de interiores</li>
+            <li>Versión en video para redes</li>
+          </ul>
+          <h4>Para quién</h4>
+          <ul class="chips">
+            <li>Inmobiliarias</li><li>Propietarios</li><li>Constructoras</li><li>Municipios</li>
+          </ul>
+          <div class="botones">
+            <a class="boton boton--rojo" href="#recorridos-360">Conocer los recorridos 360<svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <h3 style="margin-top:56px;font-size:1.5rem;font-weight:800">Más servicios</h3>
+    <div class="tarjetas">
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-termo"/></svg></div>
+        <h3>Termografía con dron</h3>
+        <p>Inspección con cámara térmica desde el aire para localizar puntos calientes o fríos y orientar el mantenimiento.</p>
+        <dl><dt>Entregamos</dt><dd>Imágenes térmicas y visibles, reporte de anomalías con su ubicación y video térmico.</dd>
+        <dt>Para</dt><dd>Parques y techos solares, industria, constructoras y municipios.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20termograf%C3%ADa%20con%20dron." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-bati"/></svg></div>
+        <h3>Batimetría</h3>
+        <p>Levantamiento del fondo de presas, bordos, lagunas, canales o ríos para conocer su profundidad y el volumen de agua o de azolve.</p>
+        <dl><dt>Entregamos</dt><dd>Modelo del fondo, curvas batimétricas, secciones y cálculo de volumen de almacenamiento o azolve.</dd>
+        <dt>Para</dt><dd>Agricultores, municipios, minería, constructoras e industria.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20batimetr%C3%ADa." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-vol"/></svg></div>
+        <h3>Cálculo de volúmenes</h3>
+        <p>Volumen de acopios, materiales, excavaciones, cortes y rellenos a partir de modelos 3D del terreno.</p>
+        <dl><dt>Entregamos</dt><dd>Reporte de volúmenes por acopio, zona o periodo, corte y relleno y mapa de diferencias.</dd>
+        <dt>Para</dt><dd>Minería, constructoras, industria y municipios.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20c%C3%A1lculo%20de%20vol%C3%BAmenes." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-des"/></svg></div>
+        <h3>Deslindes y mediciones</h3>
+        <p>Levantamiento de linderos, vértices y colindancias como apoyo técnico para tu deslinde, y medidas de superficies, distancias, alturas y pendientes.</p>
+        <dl><dt>Entregamos</dt><dd>Plano con vértices, coordenadas, rumbos, distancias y superficie; cuadro de construcción; tabla de medidas.</dd>
+        <dt>Para</dt><dd>Ejidatarios, propietarios, inmobiliarias y municipios.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20deslindes%20y%20mediciones." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-lote"/></svg></div>
+        <h3>Lotificación</h3>
+        <p>Plano de división de un terreno en lotes, manzanas y vialidades a partir de un levantamiento, como base para tu trámite ante el municipio.</p>
+        <dl><dt>Entregamos</dt><dd>Plano de lotificación, tabla de superficies por lote, cuadros de construcción y ortomosaico con los lotes.</dd>
+        <dt>Para</dt><dd>Inmobiliarias, propietarios, constructoras y ejidos.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20lotificaci%C3%B3n." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-video"/></svg></div>
+        <h3>Video con dron para bienes raíces</h3>
+        <p>Videos y fotos aéreas de terrenos, casas y desarrollos para mostrar la propiedad, su ubicación y su entorno.</p>
+        <dl><dt>Entregamos</dt><dd>Video editado horizontal y vertical, fotos aéreas y clips cortos para anuncios y redes.</dd>
+        <dt>Para</dt><dd>Inmobiliarias, propietarios y constructoras.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20video%20con%20dron%20para%20bienes%20ra%C3%ADces." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg><use href="#s-geo"/></svg></div>
+        <h3>Geomática y SIG</h3>
+        <p>Organizamos, analizamos y presentamos información geográfica: mapas temáticos, proyectos SIG y procesamiento de levantamientos.</p>
+        <dl><dt>Entregamos</dt><dd>Mapas temáticos, proyectos SIG, conversión de formatos y coordenadas, análisis espaciales.</dd>
+        <dt>Para</dt><dd>Municipios, agricultores, minería, constructoras, energía y estudiantes.</dd></dl>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20geom%C3%A1tica%20y%20SIG." target="_blank" rel="noopener">Pedir información<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="tarjeta">
+        <div class="icono" aria-hidden="true"><svg style="color:#FFFFFF"><use href="#i-wa"/></svg></div>
+        <h3>¿Tu proyecto es distinto?</h3>
+        <p>Cuéntanos qué necesitas medir, mapear o mostrar. Cada trabajo se cotiza según sus condiciones.</p>
+        <a class="enlace" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">Escríbenos<svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+    </div>
+    <p class="formatos">Entregamos en el formato que necesites, por ejemplo CAD, SIG o PDF.</p>
+  </div>
+</section>
+
+<!-- 3. RECORRIDOS 360 -->
+<section class="seccion seccion--marino" id="recorridos-360" aria-labelledby="titulo-360">
+  <div class="contenedor r360">
+    <div>
+      <span class="antetitulo">Recorridos 360</span>
+      <h2 id="titulo-360">Muestra tu propiedad desde el aire, en 360°</h2>
+      <hr class="raya">
+      <p class="intro">Tus clientes ven la propiedad y su entorno sin tener que visitarla primero. En un desarrollo, una sola vista muestra dónde queda cada lote y cuáles siguen disponibles.</p>
+      <div class="tipos">
+        <div class="tipo">
+          <h3>Aéreo con lotificación</h3>
+          <p>Panorámica desde el aire con puntos de interés (accesos, playas, parques, vialidades) y los lotes con número, manzana, superficie y estado: disponible o vendido.</p>
+        </div>
+        <div class="tipo">
+          <h3>Interiores</h3>
+          <p>Recorrido virtual en el que se “camina” de cuarto en cuarto desde el celular o la computadora. Llegan a la visita compradores que ya conocen la distribución.</p>
+        </div>
+      </div>
+      <div class="botones">
+        <a class="boton boton--rojo" href="https://tours.mozari.app/tuxpan-f0yme/" target="_blank" rel="noopener">Ver recorrido 360 de ejemplo<svg aria-hidden="true"><use href="#i-externo"/></svg><span class="sr-only">(se abre en una pestaña nueva)</span></a>
+        <!-- SEGUNDO EJEMPLO (interiores): cuando el dueño envíe el enlace, quita los comentarios y pon la URL.
+        <a class="boton boton--borde" href="URL_DEL_RECORRIDO_DE_INTERIORES" target="_blank" rel="noopener">Ver recorrido de interiores<svg aria-hidden="true"><use href="#i-externo"/></svg><span class="sr-only">(se abre en una pestaña nueva)</span></a>
+        -->
+        <a class="boton boton--borde" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20cotizar%20un%20recorrido%20360." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Cotizar mi recorrido</a>
+      </div>
+      <p class="aviso">Las superficies de los lotes salen de tu plano de lotificación o de un levantamiento; si no hay ninguno, el trazo se rotula como ilustrativo. La vista 360 sirve para ubicar los lotes, no para medirlos.</p>
+    </div>
+    <figure>
+      <img src="assets/img/recorrido-360.svg" alt="Ilustración de un recorrido 360 aéreo con lotes señalados como disponibles o vendidos y puntos de interés como playa, parque y acceso" width="800" height="460" loading="lazy">
+      <figcaption>Ilustración de referencia. Los nombres y lotes no corresponden a un desarrollo real.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Cómo trabajamos (fotos reales de campo) -->
+<section class="seccion seccion--gris" id="como-trabajamos" aria-labelledby="titulo-como">
+  <div class="contenedor">
+    <span class="antetitulo">Cómo trabajamos</span>
+    <h2 id="titulo-como">Del vuelo al resultado</h2>
+    <hr class="raya">
+    <ol class="pasos">
+      <li class="paso">
+        <picture><source srcset="assets/img/campo-playa.webp" type="image/webp"><img src="assets/img/campo-playa.jpg" alt="Dron sobre la arena de una playa, listo para despegar, con el mar al fondo" width="720" height="900" loading="lazy"></picture>
+        <div class="texto"><h3>Planeamos el vuelo</h3><p>Revisamos contigo qué necesitas y planeamos la ruta y las tomas, con buenas prácticas de seguridad y revisando las restricciones de vuelo de la zona.</p></div>
+      </li>
+      <li class="paso">
+        <picture><source srcset="assets/img/campo-gnss.webp" type="image/webp"><img src="assets/img/campo-gnss.jpg" alt="Receptor GNSS montado en un bastón para medir puntos de control en tierra" width="720" height="900" loading="lazy"></picture>
+        <div class="texto"><h3>Medimos en tierra</h3><p>Cuando el trabajo lo requiere, medimos puntos de control y de verificación con receptores GNSS para georreferenciar y comprobar el resultado.</p></div>
+      </li>
+      <li class="paso">
+        <picture><source srcset="assets/img/campo-muelle.webp" type="image/webp"><img src="assets/img/campo-muelle.jpg" alt="Dron sobre un muelle de madera junto a agua color turquesa" width="720" height="900" loading="lazy"></picture>
+        <div class="texto"><h3>Procesamos y entregamos</h3><p>Convertimos los datos en mapas, modelos, planos o recorridos, y te los entregamos en el formato que necesites.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4. VENTA DE DRONES -->
+<section class="seccion" id="drones" aria-labelledby="titulo-drones">
+  <div class="contenedor drones">
+    <div>
+      <span class="antetitulo">Venta de equipo</span>
+      <h2 id="titulo-drones">Venta de drones DJI Enterprise</h2>
+      <hr class="raya">
+      <div class="botones">
+        <a class="boton boton--rojo" href="https://wa.me/524523068820?text=Hola%2C%20quiero%20cotizar%20un%20dron%20DJI%20Enterprise" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Solicitar cotización por WhatsApp</a>
+      </div>
+      <p class="marcas">DJI y DJI Enterprise son marcas de SZ DJI Technology Co., Ltd. GeoTOF vende estos equipos mediante compraventa y no es distribuidor oficial de DJI.</p>
+    </div>
+    <div class="galeria">
+      <!-- IMÁGENES DE EQUIPOS: por ahora son ilustraciones genéricas propias.
+           Si el proveedor o DJI autorizan por escrito el uso de su material de marketing,
+           coloca las fotos en assets/equipos/ (ver assets/equipos/README.md) y sustituye estos <img>. -->
+      <figure>
+        <img src="assets/img/dron-ilustracion-frontal.svg" alt="Ilustración genérica de un dron profesional con cámara estabilizada" width="480" height="340" loading="lazy">
+        <figcaption>Ilustración genérica</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/dron-ilustracion-superior.svg" alt="Ilustración genérica de un dron profesional visto desde arriba" width="480" height="340" loading="lazy">
+        <figcaption>Ilustración genérica</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTACTO -->
+<section class="seccion seccion--marino" id="contacto" aria-labelledby="titulo-contacto">
+  <div class="contenedor">
+    <span class="antetitulo">Contacto</span>
+    <h2 id="titulo-contacto">Cuéntanos de tu proyecto</h2>
+    <hr class="raya">
+    <p class="intro">Escríbenos por WhatsApp o por correo y te respondemos con una cotización según las condiciones de tu trabajo.</p>
+    <ul class="contactos">
+      <li><a class="contacto" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span><span class="t">WhatsApp</span><span class="v">+52 452 306 8820</span></span></a></li>
+      <li><a class="contacto" href="mailto:geotof.topografia@gmail.com"><span class="ico" aria-hidden="true"><svg><use href="#i-mail"/></svg></span><span><span class="t">Correo</span><span class="v">geotof.topografia@<wbr>gmail.com</span></span></a></li>
+      <li><div class="contacto"><span class="ico ico--azul" aria-hidden="true"><svg><use href="#i-mx"/></svg></span><span><span class="t">Cobertura</span><span class="v">Servicio en todo México</span></span></div></li>
+      <li><a class="contacto" href="https://www.instagram.com/geotof_servicios/" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg><use href="#i-cam"/></svg></span><span><span class="t">Instagram</span><span class="v">@geotof_servicios</span></span></a></li>
+      <li><a class="contacto" href="https://www.facebook.com/share/1L4Kghzbav/" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg><use href="#i-fb"/></svg></span><span><span class="t">Facebook</span><span class="v">GeoTOF</span></span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <!-- FIRMA TEMPORAL. Al lanzar el H1 cambia este archivo (ver README.md) -->
+    <img class="firma-pie" src="assets/marca/geotof-firma-eslogan-blanca.svg" alt="GeoTOF, ingeniería de precisión" width="200" height="70" loading="lazy">
+    <p>Topografía con dron y fotogrametría, LiDAR, recorridos 360 y geomática. Servicio en todo México.</p>
+    <nav aria-label="Pie de página">
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#recorridos-360">Recorridos 360</a></li>
+        <li><a href="#drones">Venta de drones</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="privacidad.html">Aviso de privacidad</a></li>
+      </ul>
+    </nav>
+    <p class="legal">© 2026 GeoTOF. DJI y DJI Enterprise son marcas de SZ DJI Technology Co., Ltd.; se mencionan solo para identificar los equipos que vendemos. GeoTOF realiza la venta mediante compraventa y no es distribuidor oficial de DJI. Las ilustraciones de este sitio son de referencia.</p>
+  </div>
+</footer>
+
+<a class="flotante" href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp (se abre en una pestaña nueva)"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<script src="assets/js/menu.js" defer></script>
+</body>
+</html>

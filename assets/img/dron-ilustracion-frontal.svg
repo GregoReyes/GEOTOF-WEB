@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img"><title>Ilustración genérica de un dron profesional visto de frente, con cámara estabilizada</title><rect width="480" height="340" rx="18" fill="#EEF3FB"/><g transform="translate(240 150)">
+<rect x="-210" y="-48" width="120" height="8" rx="4" fill="#3474D4" fill-opacity="0.55"/><rect x="90" y="-48" width="120" height="8" rx="4" fill="#3474D4" fill-opacity="0.55"/>
+<rect x="-160" y="-42" width="20" height="16" rx="4" fill="#1B2B4D"/><rect x="140" y="-42" width="20" height="16" rx="4" fill="#1B2B4D"/>
+<path d="M-150 -28L-60 -6M150 -28L60 -6" stroke="#1B2B4D" stroke-width="14" stroke-linecap="round"/>
+<rect x="-70" y="-30" width="140" height="56" rx="18" fill="#1B2B4D"/><rect x="-44" y="-18" width="88" height="14" rx="7" fill="#3474D4" fill-opacity="0.55"/>
+<path d="M-56 26L-90 92M56 26L90 92" stroke="#33435F" stroke-width="9" stroke-linecap="round"/><path d="M-112 94H-66M66 94H112" stroke="#33435F" stroke-width="9" stroke-linecap="round"/>
+<rect x="-8" y="26" width="16" height="16" fill="#33435F"/><rect x="-30" y="40" width="60" height="50" rx="12" fill="#33435F"/><circle cy="65" r="16" fill="#0F1A30"/><circle cy="65" r="7" fill="#9DBDF2" fill-opacity="0.8"/></g></svg>

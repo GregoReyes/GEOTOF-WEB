@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1B2B4D">
+<meta name="robots" content="noindex">
+<title>Página no encontrada · GeoTOF</title>
+<!-- Página autocontenida: GitHub Pages la muestra en cualquier ruta inexistente,
+     así que no depende de rutas relativas a CSS, fuentes ni imágenes. -->
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1B2B4D; color: #FFFFFF; font-family: Montserrat, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; text-align: center; padding: 24px; box-sizing: border-box; }
+  .marca { font-weight: 800; font-size: 2rem; letter-spacing: -0.01em; margin: 0; }
+  .lema { color: #9DBDF2; font-weight: 600; letter-spacing: 0.24em; font-size: 0.75rem; text-transform: uppercase; margin: 2px 0 36px; }
+  .num { font-size: clamp(4rem, 18vw, 7rem); font-weight: 800; line-height: 1; margin: 0; }
+  h1 { font-size: clamp(1.3rem, 5vw, 1.8rem); margin: 10px 0 8px; }
+  p { color: #DCE6F7; }
+  .botones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+  a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; color: #FFFFFF; border: 2px solid #FFFFFF; }
+  a.rojo { background: #D62828; border-color: #D62828; }
+  a:focus-visible { outline: 3px solid #9DBDF2; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="marca">GeoTOF</p>
+  <p class="lema">Ingeniería de precisión</p>
+  <p class="num">404</p>
+  <h1>Esta página no está en el mapa</h1>
+  <p>La dirección que buscas no existe o cambió de lugar.</p>
+  <div class="botones">
+    <a class="rojo" id="inicio" href="/">Ir al inicio</a>
+    <a href="https://wa.me/524523068820?text=Hola%20GeoTOF%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+  </div>
+</main>
+<script>
+  // En github.io el sitio vive en /<repositorio>/; con dominio propio, en la raíz.
+  if (/\.github\.io$/.test(location.hostname)) {
+    var seg = location.pathname.split('/')[1];
+    if (seg) document.getElementById('inicio').href = '/' + seg + '/';
+  }
+</script>
+</body>
+</html>
